@@ -1,1 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wholesale Product Portfolio</title>
+    <meta name="description" content="Source premium, unadulterated Ethiopian red lentils, black cumin seeds, whole korarima, and split peas in bulk. Direct Mercato sourcing with commercial shipping container MOQs.">
+    <meta name="keywords" content="Wholesale Legumes, Oilseeds Sourcing, Bulk Red Lentils, Black Cumin Seeds, Forest Korarima, Yellow Split Peas, Mercato Sourcing">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Targeted structural layout overrides for the legumes and oilseeds page */
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #161616 0%, #1c1c1c 100%);
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .hero h2 {
+            color: #fff;
+            font-size: 2.5rem;
+            max-width: 850px;
+            margin: 0 auto 20px auto;
+            line-height: 1.3;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #b3b3b3;
+            max-width: 750px;
+            margin: 0 auto 30px auto;
+            line-height: 1.6;
+        }
+        .section-heading {
+            text-align: center;
+            font-size: 2rem;
+            color: #d4af37;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+        .about-box {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-left: 4px solid #d4af37;
+            padding: 40px;
+            border-radius: 4px;
+            margin-bottom: 50px;
+        }
+        .about-box p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #cdcdcd;
+        }
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+        .capability-card {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-radius: 6px;
+            padding: 25px;
+            transition: border-color 0.3s ease;
+        }
+        .capability-card:hover {
+            border-color: #d4af37;
+        }
+        .capability-card h3 {
+            color: #d4af37;
+            font-size: 1.3rem;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+        .capability-card p {
+            margin-bottom: 10px;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+        @media (max-width: 500px) {
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .spec-list {
+            list-style: none;
+            margin-top: 15px;
+            padding-left: 0;
+        }
+        .spec-list li {
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+            color: #b3b3b3;
+        }
+        .spec-list strong {
+            color: #d4af37;
+        }
+        .corporate-credentials {
+            background: #161616;
+            border-top: 1px solid #2a2a2a;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+            font-size: 0.95rem;
+        }
+        .credential-col h4 {
+            color: #d4af37;
+            margin-top: 0;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .credential-col p {
+            margin: 5px 0;
+            color: #b3b3b3;
+        }
+    </style>
+</head>
+<body>
 
+    <!-- Top Brand Banner (Scrolls naturally) -->
+    <header style="border-bottom: none; padding-bottom: 20px;">
+        <a href="index.html">
+            <img src="websiteheader.webp" alt="Black Lion Industries LLC" style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        </a>
+        <p style="color: #b3b3b3; font-style: italic; margin: 5px 0 0 0; font-size: 0.95rem;">
+            Connecting Global Markets with Premium African Origins
+        </p>
+        <p style="color: #d4af37; margin: 5px 0 0 0; font-size: 0.85rem; letter-spacing: 1px; font-weight: bold;">
+            B2B Agricultural Sourcing &bull; Bulk Import-Export Logistics &bull; Origin Supply Chain Management
+        </p>
+    </header>
+
+    <!-- Sticky Action Bar -->
+    <div class="sticky-bar">
+        <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
+            ☰ <span style="font-size: 0.95rem;">Menu</span>
+        </button>
+        <div style="display: flex; gap: 8px; align-items: center;">
+            <a href="sms:+15752709065?body=Hello%20Black%20Lion%20Industries%2C%20I%20would%20like%20to%20inquire%20about%3A%20" class="contact-link" style="background-color: transparent; color: #d4af37; border: 1px solid #d4af37; padding: 7px 14px;">Text (SMS)</a>
+            <a href="https://wa.me/15752709065" target="_blank" class="contact-link" style="padding: 8px 14px;">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Expandable Navigation Drawer -->
+    <nav id="navDrawer" class="menu-drawer">
+        <a href="index.html">Home</a>
+        <a href="specialty-lots.html">Specialty Lots (85+)</a>
+        <a href="commercial-lots.html">Commercial & High-Volume Lots</a>
+        <a href="wholesale-product-portfolio.html">Wholesale Product Portfolio</a>
+        <a href="logistics.html">Integrated Logistical Solutions</a>
+        <a href="contact.html">Inquire</a>
+    </nav>
+
+    <!-- SECTION 1: HERO TEXT -->
+    <section class="hero">
+        <h2>Commercial Import & Bulk Supply</h2>
+        <p>
+            Secure a dependable, direct pipeline for high-demand, nutrient-dense agricultural staples. Black Lion Industries operates directly at the primary wholesale distribution layers. This allows us to source pristine, unadulterated legumes, pulses, oilseeds, spices/herbs, and grains/flours directly from regional agricultural cooperatives before they face multi-layered broker markups.
+        </p>
+        <p style="font-size: 1.1rem; color: #cdcdcd; max-width: 750px; margin: -15px auto 30px auto;">
+            By shipping our products as whole, unground raw commodities, we guarantee maximum freshness, extended shelf life, and total resilience during international transit. Our bulk supply chain is built strictly for commercial diaspora distributors, packaged food brands, and international grocers who require high-yield inventory that meets rigorous purity standards.
+        </p>
+        <p style="font-size: 1.1rem; color: #cdcdcd; max-width: 750px; margin: -15px auto 30px auto;">
+            Because agricultural commodities are subject to seasonal harvest cycles, weather patterns, regional logistics, and geopolitical shifts, bulk pricing and availability fluctuate regularly. Please text or message us directly via SMS or WhatsApp for current Minimum Order Quantities (MOQs) and shipping spot quotes.
+        </p>
+        
+    </section>
+
+    <main>
+        <!-- SECTION 2: PRODUCT PORTFOLIO & SPECIFICATIONS -->
+        <section style="margin-top: 40px;">
+            <h2 class="section-heading">Wholesale Product Portfolio</h2>
+            <div class="about-box" style="margin-bottom: 30px; padding: 25px 40px;">
+                <p style="margin-bottom: 0; font-style: italic; text-align: center;">
+                    Our agricultural products are meticulously cleaned, double-sorted to eliminate debris, and packed into heavy-duty commercial storage systems designed to preserve optimal oil and moisture levels across long distances.
+                </p>
+            </div>
+            
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 35px;">
+                <a href="#oil-seeds" style="color: #d4af37; border: 1px solid #d4af37; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 0.9rem; font-weight: bold;">Oil Seeds</a>
+                <a href="#spices" style="color: #d4af37; border: 1px solid #d4af37; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 0.9rem; font-weight: bold;">Spices, Blends &amp; Herbs</a>
+                <a href="#legumes" style="color: #d4af37; border: 1px solid #d4af37; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 0.9rem; font-weight: bold;">Legumes</a>
+                <a href="#snacks" style="color: #d4af37; border: 1px solid #d4af37; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 0.9rem; font-weight: bold;">Snacks &amp; Value-Added</a>
+                <a href="#grains" style="color: #d4af37; border: 1px solid #d4af37; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-size: 0.9rem; font-weight: bold;">Grains &amp; Flours</a>
+            </div>
+
+            <div class="portfolio-grid">
+                
+                <div id="oil-seeds" class="capability-card" style="scroll-margin-top: 80px;">
+                    <h3> Oil Seeds</h3>
+                    
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Noug / Niger Seeds &bull; ኑግ (Nug)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Guizotia abyssinica
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Indigenous to the Ethiopian highlands, featuring high total lipid content and a rich linoleic acid profile. Supplied in bulk for wild birdseed manufacturing and specialty industrial or edible oil extraction.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Groundnuts / Peanuts &bull; ኦቾሎኒ (Ocholo'ni / Ocho)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Arachis hypogaea
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Segregated by variety from nutrient-dense soils to preserve their earthy flavor and high concentration of stable monounsaturated fats. Selected for cold-press oil extraction, culinary compounding, and wholesale nut markets.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Ethiopian Safflower &bull; ሱፍ / ዕርትፍ (Suf / Ertf)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Carthamus tinctorius
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Highland-cultivated oilseed prized for high linoleic acid content. Exported for heart-healthy edible oil extraction, culinary applications, birdseed, and natural dye or cosmetic formulations.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Ethiopian Carinate Mustard Seed &bull; ጎመንዘር (Gomenzer)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Brassica carinata
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Robust Ethiopian mustard cultivar optimized for high-erucic acid profiles. Demanded globally as an industrial raw material for bio-aviation fuel, specialized lubricants, and agricultural bio-fumigation.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Soybeans &bull; ሶያ አተር / አኩሪ አተር (Soya Ater / Akuri Ater)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Glycine max
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Non-GMO soybeans grown in moisture-rich belts for superior crude protein and amino acid profiles. Processed for commercial vegetable oil refining, plant-based protein manufacturing, and animal feed compounding.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Premium Sunflower Seeds &bull; የፈረንጅ ሱፍ (Yeferenj Suf)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Helianthus annuus
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Lowland-grown sunflower seeds offering strong seed weight and high oil-to-kernel percentages. Available in both high-yield oilseed grades for crushing and confectionery grades for baking and snacks.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Sesame Seeds (Humera &amp; Gondar) &bull; ሰሊጥ (Selit)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Sesamum indicum
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Mechanically cleaned and color-sorted export sesame renowned for sweet flavor, rich aroma, and high oil content. Ideal for tahini manufacturing, oil pressing, and international bakery toppings.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Flaxseed / Linseed &bull; ተልባ (Telba)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Linum usitatissimum
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            High-altitude Ethiopian flaxseed dense in alpha-linolenic acid (Omega-3) and dietary fiber. Supplied in bulk to functional food brands, health supplement makers, and industrial linseed oil processors.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div id="spices" class="capability-card" style="scroll-margin-top: 80px;">
+                    <h3>Spices, Spice Blends &amp; Herbs</h3>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            High-Oil Black Cumin Seeds &bull; ጥቁር አዝሙድ (Tikur Azmud)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Nigella sativa
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Aromatic Ethiopian black cumin seeds prized globally for high essential oil content. Exported whole or milled for artisanal bread baking, spice blending, and cold-pressed black seed oil.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Whole Korarima Pods (Ethiopian Cardamom) &bull; ኮረሪማ (Korarima)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Aframomum corrorima
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Indigenous Ethiopian spice pods offering a warm, earthy, and subtly smoky aroma distinct from green cardamom. Essential for authentic East African spice blends, meat stews, and botanical extracts.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Long Pepper &bull; ጥምዝ (Timiz)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Piper capense
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Wild-harvested indigenous peppercorn delivering an earthy, slightly sweet heat. Essential for authentic berbere formulations, kitfo seasonings, and specialty culinary spice blends.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Ethiopian Ajwain / Bishop's Weed &bull; ነጭ አዝሙድ (Nech Azmud)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Trachyspermum ammi
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Pungent, thyme-scented aromatic seeds prized for high thymol content. Heavily exported to diaspora, Middle Eastern, and South Asian markets for traditional breads, stews, and spice mixes.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Fenugreek &bull; አብሽ (Abish)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Trigonella foenum-graecum
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Whole and milled aromatic seeds cultivated for warm, maple-like bitterness. Used in berbere blends, traditional Ethiopian beverages, herbal teas, and culinary seasonings.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Ethiopian Carinate Mustard Seed &bull; ጎመንዘር (Gomenzer)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Brassica carinata
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Pungent Ethiopian mustard seed utilized in traditional condiments, pickling, and spice formulations alongside bulk industrial oilseed applications.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Turmeric &bull; እርድ (Ird)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Curcuma longa
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Cultivated in southwestern Ethiopia and exported as dried whole fingers or ground powder. Prized for vibrant natural color, warm earthy flavor, and high curcumin content.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Ginger &bull; ዝንጅብል (Zinjibil)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Zingiber officinale
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Aromatic Ethiopian ginger exported as sun-dried whole rhizomes, split pieces, or fine powder. Delivers sharp, zesty heat for food manufacturing, spice blends, and beverage production.
+                        </p>
+                    </div>
+                    
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Rue &bull; ጤና አዳም (Tena Adam)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Ruta chalepensis
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Endemic aromatic herb whose dried berries and leaves impart a distinct herbal, citrus-like note. Traditionally used in berbere blends, spiced cottage cheese (ayib), and Ethiopian coffee infusions.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Sacred Besobela (Ethiopian Basil) &bull; በሶብላ (Besobela)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Ocimum spp. (O. basilicum / O. tenuiflorum var.)
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Wild-harvested, hand-picked Ethiopian basil leaves and flower spikes dried to preserve essential oils. Essential for clarifying niter kibbeh and adding herbal depth to legume and vegetable stews.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Koseret Leaves &bull; ኮሰረት (Koseret)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Lippia abyssinica
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Endemic aromatic shrub leaves prized for a camphorous, lemony-mint fragrance. Sun-dried for infusing and preserving niter kibbeh (spiced butter), spiced oils, and herbal infusions.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Hand-Blended Ethiopian Berbere &bull; በርበሬ (Berbere)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Capsicum spp. &amp; Aromatic Spice Blend
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Complex chili seasoning blending sun-dried red peppers with ginger, garlic, fenugreek, korarima, and besobela. Offers balanced heat, subtle sweetness, and smoky depth for doro wat, misir wat, and dry rubs.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Fiery Mitmita Blend &bull; ሚጥሚጣ (Mitmita)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Capsicum frutescens &amp; Spice Blend
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Bright, pungent seasoning centering on African bird's-eye chilies ground with korarima, cloves, and sea salt. Essential for kitfo, grilled meats, and fiery table condiments.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Mekelesha Finishing Spice &bull; መከለሻ (Mekelesha)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Aromatic Seven-Spice Blend
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Traditional seven-spice finishing blend combining roasted black pepper, korarima, cloves, cinnamon, and nutmeg. Stirred into stews during final simmering to lock in sweet-savory top notes.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Niter Kibbeh Clarifying Spice Mix &bull; የንጥር ቅቤ ቅመም (Ye'Niter Kibbeh Qimem)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Lippia abyssinica, Ocimum spp. &amp; Spice Blend
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Pre-blended dry botanical mix of koseret, besobela, fenugreek, turmeric, and korarima formulated specifically for infusing and clarifying traditional Ethiopian spiced butter.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Premium Tigrayan Shiro (Seasoned Pulse Blend) &bull; የትግራይ ምጥን ሽሮ (Tigrayan Mitin Shiro)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Cicer arietinum &amp; Aromatic Spice Blend
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Pre-seasoned roasted chickpea flour intricately blended with garlic, ginger, korarima, and sacred herbs for instant preparation of authentic shiro wat.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div id="legumes" class="capability-card" style="scroll-margin-top: 80px;">
+                <h3>Legumes</h3>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Groundnuts / Peanuts &bull; ኦቾሎኒ (Ocholo'ni / Ocho)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Arachis hypogaea
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Regionally segregated Ethiopian groundnuts selected for uniform grade, earthy flavor, and monounsaturated oil content. Supplied for edible nut processing, peanut butter production, and cold-press oil extraction.
+                       </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Soybeans &bull; ሶያ አተር / አኩሪ አተር (Soya Ater / Akuri Ater)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Glycine max
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Non-GMO Ethiopian pulses offering high crude protein density for plant-based food manufacturing, soy processing, edible oil refining, and commercial livestock feed.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Premium Tigrayan Shiro (Seasoned Chickpea Flour) &bull; የትግራይ ምጥን ሽሮ (Tigrayan Mitin Shiro)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Cicer arietinum (Chickpea base with aromatic spice blend)
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Traditionally sun-dried and roasted chickpeas finely milled with garlic, ginger, korarima, and sacred herbs. Yields a rich, deeply layered, velvety stew for diaspora grocers and foodservice kitchens.
+                        </p>
+                    </div>
+
+                </div>
+  
+                <div id="snacks" class="capability-card" style="scroll-margin-top: 80px;">
+                    <h3> Snacks & Value-Added Foods</h3>
+                    
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Crunchy Dabo Kolo &bull; ዳቦ ቆሎ (Dabo Kolo)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Triticum aestivum &amp; Nigella sativa (Baked Wheat Snack)
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Bite-sized, crunchy pieces of roasted wheat dough infused with aromatic black cumin seeds (tikur azmud). Packaged for wholesale supply to diaspora grocers, cafes, and specialty snack retailers.
+                        </p>
+                    </div>
+                    
+                </div>
+
+                <div id="grains" class="capability-card" style="scroll-margin-top: 80px;">
+                    <h3>Grains &amp; Flours</h3>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Premium Whole-Grain Teff Flour (Brown &amp; Ivory) &bull; ጤፍ (Tef)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Eragrostis tef
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            100% pure, naturally gluten-free ancient super-grain milled for optimal elasticity and natural fermentation. Delivers authentic spongy texture and tangy flavor for injera flatbreads and gluten-free baking.
+                        </p>
+                    </div>
+
+                    <div class="product-item" style="border-top: 1px solid #2a2a2a; padding-top: 18px; margin-top: 18px;">
+                        <h4 style="color: #fff; font-size: 1.15rem; margin: 0 0 6px 0;">
+                            Traditional Roasted Beso (Barley Flour) &bull; በሶ (Beso)
+                        </h4>
+                        <p style="color: #d4af37; font-size: 0.9rem; font-style: italic; margin: 0 0 10px 0;">
+                            Botanical Name: Hordeum vulgare
+                        </p>
+                        <p style="color: #cdcdcd; margin: 0; line-height: 1.6;">
+                            Cleaned, golden-roasted barley finely ground into a shelf-stable, high-energy flour. Ready to mix with warm water and honey for a traditional breakfast drink or knead into savory snacks.
+                       </p>
+                    </div>
+
+                </div>
+
+    <!-- Your last <section> (e.g., .corporate-credentials) ends here -->
+    </section>
+
+    <footer style="background: #121212; border-top: 1px solid #2a2a2a; padding: 25px 20px; text-align: center; font-size: 0.85rem; color: #888;">
+        <p style="margin: 0 0 8px 0; color: #b3b3b3;">
+            &copy; 2026 Black Lion Industries LLC&trade;. All rights reserved.
+        </p>
+        <p style="margin: 0 auto; max-width: 750px; line-height: 1.5;">
+            Black Lion Industries LLC&trade;, Black Lion Industries&trade;, Black Lion Trade&trade;, and the Black Lion Industries logos are trademarks of Black Lion Industries LLC.
+        </p>
+    </footer>
+
+</body>
+</html>
