@@ -1,1 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wholesale Authentic Harar Baskets | Black Lion Industries LLC</title>
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero {
+            padding: 65px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #161616 0%, #1c1c1c 100%);
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .page-hero h2 {
+            color: #fff;
+            font-size: 2.3rem;
+            max-width: 850px;
+            margin: 0 auto 18px auto;
+            line-height: 1.3;
+        }
+        .page-hero p {
+            font-size: 1.15rem;
+            color: #b3b3b3;
+            max-width: 780px;
+            margin: 0 auto 25px auto;
+            line-height: 1.6;
+        }
+        .section-heading {
+            text-align: center;
+            font-size: 1.9rem;
+            color: #d4af37;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        .section-sub {
+            text-align: center;
+            color: #b3b3b3;
+            max-width: 760px;
+            margin: 0 auto 35px auto;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+        .overview-box {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-left: 4px solid #d4af37;
+            padding: 35px;
+            border-radius: 6px;
+            margin-bottom: 50px;
+        }
+        .overview-box p {
+            color: #cdcdcd;
+            font-size: 1.08rem;
+            margin: 0;
+            line-height: 1.65;
+        }
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 55px;
+        }
+        .product-card {
+            background: #1c1c1c;
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #d4af37;
+            border-radius: 6px;
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.3s ease;
+        }
+        .product-card:hover {
+            border-color: #d4af37;
+        }
+        .product-card h3 {
+            color: #d4af37;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+        .product-card p {
+            color: #cdcdcd;
+            font-size: 0.98rem;
+            margin-bottom: 18px;
+            line-height: 1.55;
+        }
+        .spec-list {
+            list-style: none;
+            padding: 15px 0 0 0;
+            margin: 0 0 22px 0;
+            border-top: 1px solid #2a2a2a;
+        }
+        .spec-list li {
+            color: #b3b3b3;
+            font-size: 0.94rem;
+            margin-bottom: 10px;
+            padding-left: 14px;
+            position: relative;
+        }
+        .spec-list li::before {
+            content: "•";
+            color: #d4af37;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        .advantage-card {
+            background: #161616;
+            border: 1px solid #2a2a2a;
+            border-radius: 6px;
+            padding: 25px;
+        }
+        .advantage-card h4 {
+            color: #d4af37;
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+        }
+        .advantage-card p {
+            color: #b3b3b3;
+            font-size: 0.96rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .corporate-credentials {
+            background: #161616;
+            border-top: 1px solid #2a2a2a;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+            font-size: 0.95rem;
+        }
+        .credential-col h4 {
+            color: #d4af37;
+            margin-top: 0;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .credential-col p {
+            margin: 5px 0;
+            color: #b3b3b3;
+        }
+        @media (max-width: 768px) {
+            .page-hero h2 {
+                font-size: 1.8rem;
+            }
+            .overview-box {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
 
+    <!-- Top Brand Banner -->
+    <header style="border-bottom: none; padding-bottom: 20px;">
+        <a href="index.html">
+            <img src="websiteheader.webp" alt="Black Lion Industries LLC" style="max-width: 100%; height: auto; margin-bottom: 10px;">
+        </a>
+        <p style="color: #b3b3b3; font-style: italic; margin: 5px 0 0 0; font-size: 0.95rem;">
+            Connecting Global Markets with Premium African Origins
+        </p>
+        <p style="color: #d4af37; margin: 5px 0 0 0; font-size: 0.85rem; letter-spacing: 1px; font-weight: bold;">
+            B2B Agricultural Sourcing &bull; Bulk Import-Export Logistics &bull; Origin Supply Chain Management
+        </p>
+    </header>
+
+    <!-- Sticky Action Bar -->
+    <div class="sticky-bar">
+        <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
+            ☰ <span style="font-size: 0.95rem;">Menu</span>
+        </button>
+        <div style="display: flex; gap: 8px; align-items: center;">
+            <a href="sms:+15752709065?body=Hello%20Black%20Lion%20Industries%2C%20I%20would%20like%20to%20inquire%20about%3A%20" class="contact-link" style="background-color: transparent; color: #d4af37; border: 1px solid #d4af37; padding: 7px 14px;">Text (SMS)</a>
+            <a href="https://wa.me/15752709065" target="_blank" class="contact-link" style="padding: 8px 14px;">Contact Us</a>
+        </div>
+    </div
+        
+    <!-- Expandable Navigation Drawer -->
+    <nav id="navDrawer" class="menu-drawer">
+        <a href="index.html">Home</a>
+        <a href="specialty-lots.html">Specialty Lots (85+)</a>
+        <a href="commercial-lots.html">Commercial &amp; High-Volume Lots</a>
+        <a href="legumes-oil-seeds.html">Legumes &amp; Oil Seeds Lots</a>
+        <a href="harar-baskets.html" style="color: #d4af37;">Harar Baskets</a>
+        <a href="logistics.html">Integrated Logistical Solutions</a>
+        <a href="inquire.html">Inquire</a>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h2>Authentic Harar Baskets</h2>
+        <p>Elevate your retail collection, boutique gallery, or cultural specialty store with museum-quality Ethiopian baskets sourced directly from master women artisan cooperatives in the historic walled city of Harar.</p>
+    </section>
+
+    <main>
+        <!-- OVERVIEW SECTION -->
+        <section style="margin-top: 30px;">
+            <div class="overview-box">
+                <h2 class="section-heading">Premium Hand-Woven Cultural Masterpieces</h2>
+                <p>Woven from natural desert grasses, straw, and vividly dyed palm fronds, iconic Harari baskets are celebrated worldwide for their striking geometric patterns, ultra-tight structural weaves, and rich cultural heritage across the East African diaspora.</p>
+                <p>Because true Harar basketry is meticulously hand-coiled using generational techniques that cannot be replicated by industrial machinery, each piece commands strong retail margins. Black Lion Industries LLC partners directly with master weavers in Harar to provide structured wholesale allocations for diaspora distributors, cultural retailers, and upscale home decor galleries.</p>
+            </div>
+        </section>
+
+        <!-- PRODUCT COLLECTION GRID (3 COLUMNS) -->
+        <section>
+            <h2 class="section-heading">Our Wholesale Harar Basket Collection</h2>
+            <p class="section-sub">Inventory is organized by traditional functional forms and standardized export dimensions. Every piece features an exceptionally tight coil weave engineered for structural durability.</p>
+
+            <div class="collection-grid">
+                
+                <!-- CARD 1 -->
+                <div class="product-card">
+                    <div>
+                        <h3>1. The Majestic Mesob</h3>
+                        <p>The ultimate centerpiece of the East African household. The Mesob is the large, hourglass-shaped basket traditionally used to serve communal injera meals.</p>
+                        <ul class="spec-list">
+                            <li><strong>Design Profiles:</strong> Classic vibrant multi-color geometric spirals, regal solid accents, and minimalist traditional patterns.</li>
+                            <li><strong>Sizing Options:</strong> Large (Commercial/Family Dining: 24"-30" height) and Medium (Residential Dining: 18"-22" height).</li>
+                            <li><strong>MOQ:</strong> 5 Units (Securely crated for international air or sea freight to prevent crushing).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="product-card">
+                    <div>
+                        <h3>2. The Traditional Agelgil (Leather-Wrapped Travel Baskets)</h3>
+                        <p>A beautiful, highly nostalgic piece steeped in cultural history. The Agelgil is a sturdy, dome-topped basket wrapped tightly in genuine, hand-treated Ethiopian leather straps, traditionally used to carry food on long journeys.</p>
+                        <ul class="spec-list">
+                            <li><strong>Design Profiles:</strong> Deep earthy leather tones contrasted against raw woven bases. Complete with authentic carry-straps and secure leather-bound edges.</li>
+                            <li><strong>Sizing Options:</strong> Standard (10"-14" diameter).</li>
+                            <li><strong>MOQ:</strong> 10 Units</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="product-card">
+                    <div>
+                        <h3>3. Harari Decorative Wall Plates (Lemat / Sefed)</h3>
+                        <p>Exquisite, flat-woven geometric plates used traditionally to cover food or hung collectively on walls as striking, vibrant home decor installations.</p>
+                        <ul class="spec-list">
+                            <li><strong>Design Profiles:</strong>  Highly intricate, fine-weave geometric configurations utilizing deep fuchsia, emerald green, royal purple, and brilliant yellow.</li>
+                            <li><strong>Sizing Options:</strong> Assorted diameters (12", 16", and 20" for varied gallery wall layouts).</li>
+                            <li><strong>MOQ:</strong> 25 Units (Can be assorted across colors and patterns).</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ADVANTAGE GRID (3 COLUMNS) -->
+        <section>
+            <h2 class="section-heading">The Black Lion Trade Advantage</h2>
+            <p class="section-sub">Ethical, Direct-Trade Sourcing</p>
+
+            <div class="advantage-grid">
+                
+                <div class="advantage-card">
+                    <h4>Preserving Heritage &amp; Empowering Artisans</h4>
+                    <p>We partner directly with women-led weaving cooperatives in Harar, Ethiopia. By bypassing multi-layered regional brokers, we ensure master artisans receive fair, direct-trade compensation that sustains their families and preserves centuries-old coil-weaving traditions.</p>
+                </div>
+
+                <div class="advantage-card">
+                    <h4>Rigorous Export Quality Control</h4>
+                    <p>Each basket undergoes pre-shipment inspection in Addis Ababa prior to export packing, reviewing structural weave symmetry, natural grass curing, color consistency, and leather binding integrity to align with wholesale buyer expectations.</p>
+                </div>
+
+                <div class="advantage-card">
+                    <h4>International Cargo Protection</h4>
+                    <p>Hand-woven pieces are packed using reinforced export cartons, moisture-barrier liners, and internal structural bracing to help protect against crushing, shifting, and humidity exposure during international air or sea transit.</p>
+                </div>
+
+            </div>
+        </section>
+    <!-- Your last <section> (e.g., .corporate-credentials) ends here -->
+    </section>
+
+    <footer style="background: #121212; border-top: 1px solid #2a2a2a; padding: 25px 20px; text-align: center; font-size: 0.85rem; color: #888;">
+        <p style="margin: 0 0 8px 0; color: #b3b3b3;">
+            &copy; 2026 Black Lion Industries LLC&trade;. All rights reserved.
+        </p>
+        <p style="margin: 0 auto; max-width: 750px; line-height: 1.5;">
+            Black Lion Industries LLC&trade;, Black Lion Industries&trade;, Black Lion Trade&trade;, and the Black Lion Industries logos are trademarks of Black Lion Industries LLC.
+        </p>
+    </footer>
+
+</body>
+</html>
