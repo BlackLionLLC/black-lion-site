@@ -179,17 +179,32 @@
             B2B Agricultural Sourcing &bull; Bulk Import-Export Logistics &bull; Origin Supply Chain Management
         </p>
     </header>
-
-    <!-- Sticky Action Bar -->
-    <div class="sticky-bar">
-        <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
-            ☰ <span style="font-size: 0.95rem;">Menu</span>
-        </button>
-        <div style="display: flex; gap: 8px; align-items: center;">
-            <a href="sms:+15752709065?body=Hello%20Black%20Lion%20Industries%2C%20I%20would%20like%20to%20inquire%20about%3A%20" class="contact-link" style="background-color: transparent; color: #d4af37; border: 1px solid #d4af37; padding: 7px 14px;">Text (SMS)</a>
-            <a href="https://wa.me/15752709065" target="_blank" class="contact-link" style="padding: 8px 14px;">Contact Us</a>
+    <!-- Sticky Action Bar Wrapper -->
+    <div class="sticky-wrapper">
+        
+        <!-- Row 1: Your Exact Existing Sticky Bar -->
+        <div class="sticky-bar" style="position: static; border-bottom: none;">
+            <button class="hamburger-btn" onclick="document.getElementById('navDrawer').classList.toggle('open')">
+                ☰ <span style="font-size: 0.95rem;">Menu</span>
+            </button>
+            <div style="display: flex; gap: 8px; align-items: center;">
+                <a href="sms:+15752709065?body=Hello%20Black%20Lion%20Industries%2C%20I%20would%20like%20to%20inquire%20about%3A%20" class="contact-link" style="background-color: transparent; color: #d4af37; border: 1px solid #d4af37; padding: 7px 14px;">Text (SMS)</a>
+                <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="contact-link" style="padding: 8px 14px;">Contact Us</a>
+            </div>
         </div>
-    </div
+    
+        <!-- Row 2: Media & Visual Catalog Strip -->
+        <div class="sticky-media-row">
+            <span style="color: #aaa;">Media &amp; Lots:</span>
+            <a href="https://wa.me" target="_blank" rel="noopener noreferrer">WhatsApp Catalog</a>
+            <span style="color: #555;">|</span>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <span style="color: #555;">|</span>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+    
+    </div>
+        
         
     <!-- Expandable Navigation Drawer -->
     <nav id="navDrawer" class="menu-drawer">
