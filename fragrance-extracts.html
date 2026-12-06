@@ -9,10 +9,12 @@
     <meta name="keywords" content="Ethiopian fragrance extracts, bulk essential oils Ethiopia, Tigrayan chamomile oil, Jasminum grandiflorum absolute, Pelargonium graveolens oil, Rosa damascena distillate, wholesale botanical extracts, floral hydrosols bulk, Black Lion Industries LLC, cosmetic raw materials Africa">
     <link rel="stylesheet" href="style.css">
     <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
         html {
             scroll-behavior: smooth;
         }
-        /* Targeted structural layout overrides for the legumes and oilseeds page */
         .hero {
             padding: 80px 20px;
             text-align: center;
@@ -55,8 +57,9 @@
         }
         .capabilities-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
             gap: 25px;
+            width: 100%;
             margin-bottom: 60px;
         }
         .capability-card {
@@ -64,6 +67,11 @@
             border: 1px solid #2a2a2a;
             border-radius: 6px;
             padding: 25px;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
             transition: border-color 0.3s ease;
         }
         .capability-card:hover {
@@ -83,11 +91,6 @@
             grid-template-columns: 1fr;
             gap: 25px;
             margin-bottom: 60px;
-        }
-        @media (max-width: 500px) {
-            .portfolio-grid {
-                grid-template-columns: 1fr;
-            }
         }
         .spec-list {
             list-style: none;
@@ -110,7 +113,7 @@
         }
         .credentials-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
             gap: 30px;
             max-width: 1000px;
             margin: 0 auto;
@@ -127,49 +130,41 @@
             margin: 5px 0;
             color: #b3b3b3;
         }
-        /* 1. Prevent padding and borders from adding to element widths */
-        *, *::before, *::after {
-            box-sizing: border-box;
-        }
-    
-        html, body {
-            max-width: 100%;
-            overflow-x: hidden;
-        }
-    
-        /* 2. Responsive Grid that never exceeds 100% of a smartphone viewport */
-        .capabilities-grid,
-        .lot-grid-wrapper,
-        .extract-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-            gap: 20px;
-            width: 100%;
-        }
-    
-        /* 3. Keep cards and long botanical names contained inside the viewport */
-        .capability-card,
-        .premium-lot-card,
-        .extract-card {
-            width: 100%;
-            max-width: 100%;
-            min-width: 0;
-            overflow-wrap: break-word;
-            word-wrap: break-word;
-        }
-    
-        /* 4. Tighten outer body/card padding on narrow smartphones */
-        @media (max-width: 480px) {
+
+        /* Force strict mobile single-column wrapping */
+        @media (max-width: 768px) {
             body {
-                padding: 14px;
+                padding: 12px !important;
+            }
+            .hero {
+                padding: 40px 15px;
+            }
+            .hero h2 {
+                font-size: 1.7rem;
+            }
+            .capabilities-grid,
+            .portfolio-grid,
+            .credentials-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                width: 100% !important;
+                max-width: 100% !important;
             }
             .capability-card,
-            .premium-lot-card,
-            .extract-card {
-                padding: 18px 16px;
+            .capability-card *,
+            .about-box,
+            .about-box * {
+                max-width: 100% !important;
+                min-width: 0 !important;
+                white-space: normal !important;
+                overflow-wrap: break-word !important;
+                word-break: break-word !important;
+            }
+            .capability-card {
+                padding: 18px 15px !important;
             }
         }
-</style>
+    </style>
 
 </head>
 <body>
