@@ -127,6 +127,50 @@
             margin: 5px 0;
             color: #b3b3b3;
         }
+        /* 1. Prevent padding and borders from adding to element widths */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+    
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+    
+        /* 2. Responsive Grid that never exceeds 100% of a smartphone viewport */
+        .capability-grid,
+        .lot-grid-wrapper,
+        .extract-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: 20px;
+            width: 100%;
+        }
+    
+        /* 3. Keep cards and long botanical names contained inside the viewport */
+        .capability-card,
+        .premium-lot-card,
+        .extract-card {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+    
+        /* 4. Tighten outer body/card padding on narrow smartphones */
+        @media (max-width: 480px) {
+            body {
+                padding: 14px;
+            }
+            .capability-card,
+            .premium-lot-card,
+            .extract-card {
+                padding: 18px 16px;
+            }
+        }
+</style>
+
     </style>
 </head>
 <body>
